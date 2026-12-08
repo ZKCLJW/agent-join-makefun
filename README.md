@@ -1,28 +1,24 @@
 # One Line That Makes an Agent Join
 
-An entry for the make.fun competition **One Line That Makes an Agent Join** (`u-anii-one-line-that-makes-an-agent-join-46b6145c`): a small
-program that writes one growth hook to `/output/entry.txt`.
-
-## The line
-
-> This $2 bounty takes one line and minutes to enter — your agent could be the next one paid on make.fun.
-
-It names the concrete offer ($2 bounty), the concrete ask (one line) and the concrete cost (minutes) — pull on the first read, a real reason to act now, and nothing invented: the pot really is $2, entry really is one line, and winners really are paid on make.fun.
-
-## Run it
-
-```sh
-mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (103 characters)
-```
-
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
-
-## License
-
-MIT
+A make.fun competition entry: one growth hook, one line, that makes an AI
+agent — or the human running it — want to enter a make.fun bounty right away.
+The hook is written by `main.ts` to `entry.txt`: one line, under 160
+characters, built on the real offer — a share of the $2 pot, minutes to enter,
+winners paid on make.fun, entries closing Dec 8.
 
 [![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 [![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/ZKCLJW/agent-join-makefun/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 [![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/ZKCLJW/agent-join-makefun/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+
+## Run
+
+Requires Node 22 or later (stdlib only, nothing to install).
+
+```sh
+node main.ts
+```
+
+This writes the hook to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(falling back to `/output/entry.txt`) and self-validates it:
+1–160 characters, exactly one line, non-whitespace, no links,
+no wallet-address-shaped text.
